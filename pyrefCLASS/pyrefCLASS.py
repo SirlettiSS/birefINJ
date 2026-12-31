@@ -340,3 +340,5 @@ def create_inifile(*args, **kwargs):
         raise RuntimeError("create_inifile uses " + ini + " but the background was set for " + _bg_info[0] +
                            ": call set_background('" + ini + "') first.")
     return _create_inifile_orig(*args, **kwargs)
+
+set_background('biref_default_inject.ini')
